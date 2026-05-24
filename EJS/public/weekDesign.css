@@ -1,0 +1,27 @@
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+  }
+
+  
+
+  h1{
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 45%, #d4af37 100%);
+    color: #f5e6b3;
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding: 20px 40px;
+    border-left: 6px solid #d4af37;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.5);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    font-family: "Georgia", serif;
+  }
